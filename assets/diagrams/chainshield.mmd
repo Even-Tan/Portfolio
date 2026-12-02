@@ -1,0 +1,19 @@
+flowchart TD
+    subgraph DESIGN["ChainShield 高层技术方案（实现状态待核验）"]
+        USGS["USGS 生产与产能数据<br/>候选来源"] -.-> INGEST["数据接入与清洗<br/>方案"]
+        TRADE["海关统计 / UN Comtrade<br/>候选来源"] -.-> INGEST
+        INGEST -.-> M0["M0 供应基线<br/>模块规划"]
+        M0 -.-> M1["M1 来源风险<br/>模块规划"]
+        M0 -.-> M2["M2 显式冲击测算<br/>模块规划"]
+        M1 -.-> REVIEW["风险解释与证据<br/>方案"]
+        M2 -.-> M3["M3 条件响应优化<br/>模块规划"]
+        M3 -.-> M4["M4 实验验证<br/>规划"]
+        API["FastAPI 服务<br/>架构方案"] -.-> M0
+        API -.-> M1
+        API -.-> M2
+        API -.-> M3
+        API -.-> M4
+        ANDROID["Android 客户端<br/>架构方案"] -.-> API
+    end
+    classDef proposal fill:#fff,stroke:#64748b,stroke-dasharray:5 5;
+    class USGS,TRADE,INGEST,M0,M1,M2,REVIEW,M3,M4,API,ANDROID proposal;

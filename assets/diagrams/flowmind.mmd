@@ -1,0 +1,16 @@
+flowchart TD
+    subgraph DESIGN["FlowMind 原型方案（非实现状态声明）"]
+        U["用户"] --> UI["Streamlit 页面层<br/>原型设计"]
+        UI --> APP["学习业务逻辑<br/>方案层"]
+        APP --> PLAN["计划管理"]
+        APP --> KNOW["知识整理"]
+        APP --> COACH["语言陪练"]
+        APP --> VALID["结构化解析与规则校验<br/>设计方案"]
+        VALID --> CONFIRM["用户确认"]
+        CONFIRM --> PLAN
+        APP -.-> LLM["大模型 API<br/>实际接入待核验"]
+        APP -.-> VISION["视觉理解 API<br/>计划接入"]
+        COACH -.-> SPEECH["Web Speech API<br/>计划接入"]
+    end
+    classDef pending fill:#fff,stroke:#64748b,stroke-dasharray:5 5;
+    class LLM,VISION,SPEECH pending;
