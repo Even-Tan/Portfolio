@@ -2,7 +2,7 @@
 
 [简体中文](README.md)
 
-**Qiw en Tan | Software Engineering Undergraduate | Expected Graduation: June 2028**
+**Software Engineering Undergraduate | Expected Graduation: June 2028**
 
 **Target roles:** AI Application Development / AI Agent Engineering / Python Backend Development
 
